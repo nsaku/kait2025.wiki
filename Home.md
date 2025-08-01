@@ -10,6 +10,9 @@
 
 ### 補足資料
 
+[平成30年我が国の人口動態（要PW, ZIP）](https://github.com/nsaku/kait2025/raw/main/81-1a2.zip)
+[平成30年我が国の人口動態（要PW, ZIP）](https://github.com/nsaku/kait2025/raw/main/81-1a2.zip)
+
 [Googleアカウントとアンケートの作り方、公開方法（PDF）](https://github.com/nsaku/kait2025/raw/main/240729_sup_google_account-enquete.pdf)<br/>
 [Excelの操作（PDF）](https://github.com/nsaku/kait2025/raw/main/sup_excel_basic.pdf)<br/>
 [Excelで都道府県ランキングの加工（Excel）](https://github.com/nsaku/kait2025/raw/main/240729_todoran.xlsx)<br/>
