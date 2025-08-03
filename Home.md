@@ -49,7 +49,7 @@
 ### 資料
 
 [分散分析、カイ二乗検定計算用Excel（Excel）](https://github.com/nsaku/kait2025/raw/main/anova_chi-squared.xlsx)<br/>
-[（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2025/raw/main/230803_sup_metaboanalyst.pdf) ★<br/>
+[（参考）MetaboAnalystによる多変量解析（PDF）](https://github.com/nsaku/kait2025/raw/main/sup_metaboanalyst.pdf) <br/>
 
 ### データ
 
