@@ -63,7 +63,8 @@
 第１３回　自習（課題検討、発表準備）<br/>
 第１４回　発表会<br/>
 
-[各班の発表会スライド（要PW、ZIP 8.76 MB）](https://sakura-kagaku.net/kait/2025/happyou.zip)<br/>
+[各班の発表会スライド（要PW、ZIP 52 MB）](https://sakura-kagaku.net/kait/2025/happyou.zip)<br/>
+ユーザー名、パスワードを入れてアクセスすると、zipファイルが自動的にダウンロードされます。zipファイルの解凍にもパスワードが必要です。</br>
 
 # 主要なサイト
 
